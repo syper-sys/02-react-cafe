@@ -21,9 +21,6 @@ function App() {
       [type]: vote[type] + 1,
     });
   }
-  {
-    console.log(vote);
-  }
   function resetVotes() {
     setVote(votes);
   }
