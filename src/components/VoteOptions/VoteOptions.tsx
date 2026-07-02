@@ -19,13 +19,11 @@ function VoteOptions({ onVote, onReset, canReset }: VoteOptionsProps) {
       <button onClick={() => onVote("bad")} className={css.button}>
         Bad
       </button>
-      <button
-        onClick={onReset}
-        className={`${css.button} ${css.reset}`}
-        hidden={!canReset}
-      >
-        Reset
-      </button>
+      {canReset && (
+        <button onClick={onReset} className={`${css.button} ${css.reset}`}>
+          Reset
+        </button>
+      )}
     </div>
   );
 }
